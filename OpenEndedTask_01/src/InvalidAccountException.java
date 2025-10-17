@@ -1,0 +1,7 @@
+
+// InvalidAccountException.java
+public class InvalidAccountException extends BankException {
+    public InvalidAccountException(String message) {
+        super(message);
+    }
+}
